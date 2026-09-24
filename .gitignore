@@ -11,8 +11,6 @@ yarn-error.log*
 bun-debug.log*
 
 # env
-.env
-.env.*
 !.env.example
 
 # coverage / caches
@@ -28,3 +26,4 @@ coverage/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
